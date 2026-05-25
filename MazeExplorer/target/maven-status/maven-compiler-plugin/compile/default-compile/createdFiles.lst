@@ -1,0 +1,11 @@
+com\maze\client\MazeApp.class
+com\maze\server\MazeGenerator.class
+com\maze\model\MazeMap.class
+module-info.class
+com\maze\client\MazeView.class
+com\maze\server\GameServer.class
+com\maze\client\GameClient.class
+com\maze\client\MazeView$1.class
+com\maze\server\ClientHandler.class
+com\maze\model\Player.class
+com\maze\database\DatabaseManager.class
